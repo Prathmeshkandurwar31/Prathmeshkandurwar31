@@ -551,7 +551,7 @@ open_to:
 
 <a href="https://github.com/prathmeshkandurwar31"><img src="https://img.shields.io/badge/GitHub-Projects%20%26%20Code-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<a href="https://github.com/prathmeshkandurwar31"><img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-6D28D9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+<a href="[https://github.com/prathmeshkandurwar31](https://github.com/Prathmeshkandurwar31/prathmeshkandurwar31.github.io)"><img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-6D28D9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 
 <br/>
 
