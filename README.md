@@ -14,7 +14,14 @@
 
 <br/>
 
-<a href="https://github.com/prathmeshkandurwar31"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Profile-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/prathmeshkandurwar31" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-View%20Profile-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+</a>
+
+<!-- Personal Portfolio -->
+<a href="https://prathmeshkandurwar31.github.io/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-6D28D9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Personal Portfolio"/>
+</a>
 <a href="https://www.linkedin.com/in/prathmesh-kandurwar-59b63a2b2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4338CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:prathmeshkandurwar18@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/prathmeshkandurwar31"><img src="https://img.shields.io/badge/GitHub-Follow-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
